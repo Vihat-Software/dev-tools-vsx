@@ -1,0 +1,33 @@
+# Viewer
+
+Rich, read-only viewers for the files VS Code doesn't show well. It is the same viewer as the Dev Tools browser extension, running inside your editor.
+
+## Formats
+
+| Format | Files | What you get |
+| --- | --- | --- |
+| Log | `.log` | Level highlighting (error / warn / info / debug), ANSI colors, search, live follow while the file grows |
+| HAR | `.har` | Network request table with filters, headers, payloads, timings and response bodies |
+| JSON | `.json` | Formatted view that expands nested JSON inside strings, shows epoch timestamps as dates, and can sort keys |
+| JSON Lines | `.jsonl` `.ndjson` | Table view with auto-detected columns, plus level / text filters |
+| CSV / TSV | `.csv` `.tsv` | Table view |
+| Markdown | `.md` `.markdown` | Rendered preview (with math), outline and source |
+| SVG | `.svg` | Rendered preview and source; download as PNG / JPG / WebP at a size you set |
+| GraphQL | `.graphql` `.gql` | Syntax-highlighted view |
+| Lottie | `.lottie` `.lottie.json` | Animated preview with playback controls, plus the source JSON |
+
+## Open a file
+
+- **Explorer:** right-click a supported file → **DevTools: Open in Viewer**.
+- **Editor tab bar:** click the Dev Tools button, or use the `…` menu.
+- **Open With…:** right-click → **Open With…** → **Dev Tools Viewer**, or **Reopen Editor With…** for the file you're in.
+- **Open in Viewer As…:** pick the format yourself when the extension doesn't match the content (a `.txt` that is really JSON Lines, say).
+- **Selection:** select text in any editor → right-click → **DevTools: Open Selection in Viewer As…** to view it as JSON, log, Markdown and more in a side panel. These side panels have an **Edit** button that shows an editor next to a live preview. Changes stay in the panel — use Copy or Download to take them out.
+
+The viewer never replaces your default editor.
+
+## Good to know
+
+- Files opened from disk are read-only. The viewer follows the file as it changes (250 ms debounce), so you can tail a growing log; edit in VS Code's own editor.
+- The first open follows your VS Code light or dark theme. Pick any other palette from the viewer's theme menu and it is remembered.
+- Everything runs locally; your files are never uploaded.

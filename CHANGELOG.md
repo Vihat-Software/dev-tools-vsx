@@ -1,0 +1,48 @@
+# Changelog — VS Code extension
+
+## 1.5.0
+
+- New image preview: a thumbnail in the gutter and a hover preview (size, dimensions, reveal links) for image references in any file — relative, absolute and workspace paths (including `/logo.png` → `public/`, `@/…` aliases and tsconfig/jsconfig `paths`), markdown links, `url(...)`, `http(s)` URLs and `data:image` URIs. Inline `<svg>` elements and SVG React components get a preview too. Configure with `devToolsViewer.gutterPreview.*` settings.
+- New line commands: sort (ascending, descending, case-insensitive, natural, by length), reverse, shuffle, unique and remove duplicate lines — run from the Command Palette on the selection or the whole file.
+- README lists the core features, each with its own guide (samples, settings) under `docs/`.
+
+## 1.4.0
+
+- New status-bar file size for the active file (or the selection), with an optional gzip size. Click it for a table of size details (bytes, gzip, brotli, lines…) in the Output panel. Configure with `devToolsViewer.fileSize.*` settings.
+
+## 1.3.1
+
+- Markdown edit mode keeps the editor and preview scrolled to the same section — scrolling either side moves the other.
+
+## 1.3.0
+
+- Panels opened from "Open SVG Component" and "Open Selection As…" can now be edited: an Edit button shows the editor next to a live preview (e.g. to tweak an SVG's colors). Changes stay in the panel — use Copy or Download to take them out; files opened from disk are unchanged.
+- "Open SVG Component" now keeps `<style>` (including CSS held in a `const` or `dangerouslySetInnerHTML`) and constant attribute values, and its editor starts wrapped and beautified.
+
+## 1.2.0
+
+- SVG files can be downloaded as PNG, JPG or WebP from the viewer's Download dropdown, at a width and height you set (up to 8192px, with an aspect-ratio lock and a reset button).
+- New "DevTools: Open SVG Component" (right-click in a JS/JSX/TS/TSX editor, or a `.jsx`/`.tsx`/`.js` file in the Explorer or its tab): extracts the `<svg>` from a React / React Native component — the one under the cursor, in the selection, or one you pick — and opens it in the SVG viewer.
+
+## 1.1.1
+
+- Markdown preview now renders math: `$…$` inline and `$$…$$` display.
+- "DevTools: Format with FracturedJson" and "DevTools: Minify JSON" now also work on selected JSON text in any file type, not just `.json`/`.jsonc`.
+- All commands now share a "DevTools:" prefix in the Command Palette and context menus (e.g. "DevTools: Open in Viewer", "DevTools: Minify JSON").
+
+## 1.1.0
+
+- Added FracturedJson formatting for `.json`/`.jsonc`: Format Document / Format Selection (pick it via "Format Document With…"), "Format with FracturedJson" and "Minify JSON" commands, and `devToolsViewer.fracturedJson.*` settings.
+
+## 1.0.2
+
+- Added `.json` files: formatted, foldable view with search, nested JSON-in-string expansion, epoch-timestamp hints, and Sort Keys / Smart Format options.
+
+## 1.0.1
+
+- Added links to the browser extension and desktop app in the README.
+
+## 1.0.0
+
+- Opens the formats VS Code can't show well: log, HAR, JSON Lines, CSV/TSV, Markdown, SVG, GraphQL and Lottie (`.lottie` and `.lottie.json`).
+- Right-click a file, use the tab bar, or "Open With" to open it. "Open As…" views any file as a chosen type; "Open Selection As…" does the same for selected text.
