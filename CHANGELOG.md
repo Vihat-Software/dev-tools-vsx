@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.5.1
+
+- Fixed Ctrl/Cmd+F not opening find in the viewer until you clicked into the text first.
+
 ## 1.5.0
 
 - New image preview: a thumbnail in the gutter and a hover preview (size, dimensions, reveal links) for image references in any file — relative, absolute and workspace paths (including `/logo.png` → `public/`, `@/…` aliases and tsconfig/jsconfig `paths`), markdown links, `url(...)`, `http(s)` URLs and `data:image` URIs. Inline `<svg>` elements and SVG React components get a preview too. Configure with `devToolsViewer.gutterPreview.*` settings.

@@ -15,26 +15,6 @@ A developer toolkit for VS Code: a rich viewer for the files the editor doesn't 
 
 Everything runs locally. Your files are never uploaded.
 
-## Viewer formats
-
-| Format     | Files                    |
-| ---------- | ------------------------ |
-| Log        | `.log`                   |
-| HAR        | `.har`                   |
-| JSON       | `.json`                  |
-| JSON Lines | `.jsonl` `.ndjson`       |
-| CSV / TSV  | `.csv` `.tsv`            |
-| Markdown   | `.md` `.markdown`        |
-| SVG        | `.svg`                   |
-| GraphQL    | `.graphql` `.gql`        |
-| Lottie     | `.lottie` `.lottie.json` |
-
-What each one shows is in the [viewer guide](docs/viewer.md).
-
-## Getting started
-
-Right-click a supported file → **DevTools: Open in Viewer**, or run any **DevTools:** command from the Command Palette. The viewer never replaces your default editor. Every option is in the guides above.
-
 ## Also from Dev Tools
 
 The same toolkit, everywhere you work:
