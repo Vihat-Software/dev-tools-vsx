@@ -1,0 +1,53 @@
+# Trusted publishing for the Dev Tools Viewer VS Code extension.
+# Source of truth lives in the private monorepo (scripts/vsx/publish.yml); `yarn vscode:sync-docs`
+# copies it to .github/workflows/publish.yml in this repo — don't edit it here.
+#
+# Flow: `yarn vscode:release` (private repo) builds the .vsix and attaches it to a GitHub
+# release here; publishing that release runs this workflow, which signs in to Azure with a
+# GitHub OIDC token (federated credential — no PAT stored anywhere) and publishes the attached .vsix.
+name: Publish
+
+on:
+    release:
+        types: [published]
+    workflow_dispatch:
+        inputs:
+            tag:
+                description: Release tag whose .vsix to publish (e.g. v1.5.1)
+                required: true
+
+permissions:
+    contents: read
+    id-token: write # OIDC token for azure/login
+
+jobs:
+    publish:
+        runs-on: ubuntu-latest
+        environment: marketplace # add required reviewers on this environment for a manual approval gate
+        env:
+            TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        steps:
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+
+            - name: Download the release's .vsix
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.vsix' --dir .
+
+            - name: Sign in to Azure (OIDC)
+              uses: azure/login@v2
+              with:
+                  client-id: ${{ vars.AZURE_CLIENT_ID }}
+                  tenant-id: ${{ vars.AZURE_TENANT_ID }}
+                  allow-no-subscriptions: true
+
+            - name: Publish to the VS Marketplace
+              run: npx --yes @vscode/vsce publish --azure-credential --packagePath ./*.vsix
+
+            # Open VSX has no OIDC: this one still needs an OVSX_PAT secret on the `marketplace` environment.
+            - name: Publish to Open VSX
+              env:
+                  OVSX_PAT: ${{ secrets.OVSX_PAT }}
+              run: npx --yes ovsx publish ./*.vsix -p "$OVSX_PAT"
