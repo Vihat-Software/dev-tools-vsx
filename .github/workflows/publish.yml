@@ -3,8 +3,10 @@
 # copies it to .github/workflows/publish.yml in this repo — don't edit it here.
 #
 # Flow: `yarn vscode:release` (private repo) builds the .vsix and attaches it to a GitHub
-# release here; publishing that release runs this workflow, which signs in to Azure with a
-# GitHub OIDC token (federated credential — no PAT stored anywhere) and publishes the attached .vsix.
+# release here; publishing that release runs this workflow, which exchanges a GitHub OIDC token
+# for a short-lived Marketplace credential (`vsce publish --oidc`, no PAT stored anywhere) and
+# publishes the attached .vsix. Needs a Trusted Publishing policy on the publisher pointing at this
+# repo + workflow file name `publish.yml` (+ environment `marketplace` if the policy asks for one).
 name: Publish
 
 on:
@@ -18,7 +20,7 @@ on:
 
 permissions:
     contents: read
-    id-token: write # OIDC token for azure/login
+    id-token: write # OIDC token for `vsce publish --oidc`
 
 jobs:
     publish:
@@ -36,15 +38,8 @@ jobs:
                   GH_TOKEN: ${{ github.token }}
               run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.vsix' --dir .
 
-            - name: Sign in to Azure (OIDC)
-              uses: azure/login@v2
-              with:
-                  client-id: ${{ vars.AZURE_CLIENT_ID }}
-                  tenant-id: ${{ vars.AZURE_TENANT_ID }}
-                  allow-no-subscriptions: true
-
             - name: Publish to the VS Marketplace
-              run: npx --yes @vscode/vsce publish --azure-credential --packagePath ./*.vsix
+              run: npx --yes @vscode/vsce@^4.0.2 publish --oidc --packagePath ./*.vsix
 
             # Open VSX has no OIDC: this one still needs an OVSX_PAT secret on the `marketplace` environment.
             - name: Publish to Open VSX
