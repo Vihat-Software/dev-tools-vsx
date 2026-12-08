@@ -1,5 +1,30 @@
 # Changelog — VS Code extension
 
+## 1.7.0
+
+- New quick log: select a variable and press Ctrl+Alt+L to insert a log line below it for JS/TS, Go, PHP, Lua, Shell and Java. Several variables in one selection (`a, b` or function parameters) get one log each; non-variable selections are skipped.
+- New Log Lines view in the Explorer lists every log line in the active file: click to jump, delete one, or clear all.
+- Configure the prefix, delimiter, quote, file name, line number, class / function name, semicolon and log function with `devToolsViewer.log.*` settings.
+
+## 1.6.0
+
+- JSON formatting is no longer FracturedJson-only: choose Standard, Compact arrays, Sorted keys or FracturedJson with the `devToolsViewer.json.formatter` setting.
+- New commands: Format JSON With…, Sort JSON Keys (A→Z / Z→A), Escape as JSON String and Unescape JSON String. Minify JSON now also works on plain JSON without FracturedJson.
+
+## 1.5.4
+
+- CSV, TSV and JSONL files can now be exported as .csv, .tsv, .jsonl or .json, optionally only the filtered rows; JSON arrays of objects can export as .csv or .tsv.
+
+## 1.5.3
+
+- Fixed CSV files separated by semicolons, pipes or tabs not splitting into columns.
+
+## 1.5.2
+
+- Fixed the Raw view (and colorized log view) missing line numbers; they now match the editor views' gutter width and line height.
+- Fixed the log view's line-number column being narrower than in other views.
+- Fixed Ctrl/Cmd+F not opening find: every viewer now uses VS Code's own find widget.
+
 ## 1.5.1
 
 - Fixed Ctrl/Cmd+F not opening find in the viewer until you clicked into the text first.

@@ -2,6 +2,8 @@
 
 Rich, read-only viewers for the files VS Code doesn't show well. It is the same viewer as the Dev Tools browser extension, running inside your editor.
 
+![Log viewer with level highlighting](media/viewer-log.gif)
+
 ## Formats
 
 | Format | Files | What you get |
@@ -15,6 +17,40 @@ Rich, read-only viewers for the files VS Code doesn't show well. It is the same 
 | SVG | `.svg` | Rendered preview and source; download as PNG / JPG / WebP at a size you set |
 | GraphQL | `.graphql` `.gql` | Syntax-highlighted view |
 | Lottie | `.lottie` `.lottie.json` | Animated preview with playback controls, plus the source JSON |
+
+## Previews
+
+### JSON
+
+Nested JSON inside strings is expanded, epoch timestamps get a date hint, and keys can be sorted. Each option toggles from the toolbar.
+
+![JSON viewer toggling Expand Nested, Sort Keys and Epoch Hints](media/viewer-json.gif)
+
+### JSON Lines and CSV / TSV
+
+Columns are detected automatically. Search and filter by level or field; the tab shows how many rows match.
+
+![JSON Lines table filtered by a search term](media/viewer-jsonl.gif)
+
+![CSV table view](media/viewer-csv.png)
+
+### SVG
+
+Switch between the rendered preview and the source, zoom, and download as PNG, JPG or WebP.
+
+![SVG preview and source tabs with zoom](media/viewer-svg.gif)
+
+### Markdown
+
+Rendered preview with math, tables, code blocks and an outline.
+
+![Markdown preview with outline](media/viewer-markdown.png)
+
+### Themes
+
+The first open follows your VS Code light or dark theme. Pick another palette from the theme menu and it is remembered.
+
+![Switching the viewer theme](media/viewer-themes.gif)
 
 ## Open a file
 
