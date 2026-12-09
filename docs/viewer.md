@@ -58,7 +58,7 @@ The first open follows your VS Code light or dark theme. Pick another palette fr
 - **Editor tab bar:** click the Dev Tools button, or use the `…` menu.
 - **Open With…:** right-click → **Open With…** → **Dev Tools Viewer**, or **Reopen Editor With…** for the file you're in.
 - **Open in Viewer As…:** pick the format yourself when the extension doesn't match the content (a `.txt` that is really JSON Lines, say).
-- **Selection:** select text in any editor → right-click → **DevTools: Open Selection in Viewer As…** to view it as JSON, log, Markdown and more in a side panel. These side panels have an **Edit** button that shows an editor next to a live preview. Changes stay in the panel — use Copy or Download to take them out.
+- **Selection:** select text in any editor → right-click → **DevTools: Open Selection in Viewer As…** to view it as JSON, log, Markdown and more in a side panel. These side panels have an **Edit** button that shows an editor next to a live preview. Changes stay in the panel — use Copy or Download to take them out. The editor there also supports [Toggle Quotes](toggle-quotes.md).
 
 The viewer never replaces your default editor.
 

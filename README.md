@@ -13,6 +13,7 @@ A developer toolkit for VS Code: a rich viewer for the files the editor doesn't 
 | **JSON formatters**         | Standard, compact, sorted-keys and FracturedJson formatting; minify, sort keys, escape / unescape          | [docs/json-tools.md](docs/json-tools.md)         |
 | **SVG components**          | Open the `<svg>` of a React / React Native component in the SVG viewer                                     | [docs/svg-component.md](docs/svg-component.md)   |
 | **Gutter preview**          | Image thumbnails in the gutter and on hover for paths, URLs, data URIs and inline SVG                      | [docs/gutter-preview.md](docs/gutter-preview.md) |
+| **Toggle quotes**           | Cycle the quotes around the cursor between `"`, `'` and `` ` `` (`Alt+Q`); the quote list is configurable  | [docs/toggle-quotes.md](docs/toggle-quotes.md)   |
 | **Sort lines**              | Sort, reverse, shuffle and de-duplicate lines                                                              | [docs/sort-lines.md](docs/sort-lines.md)         |
 | **Log lines**               | Insert a log for the selected variable (JS/TS, Go, PHP, Lua, Shell, Java); list, jump to and clear them    | [docs/log-lines.md](docs/log-lines.md)           |
 | **File size**               | Status-bar size of the file or selection, with a gzip / brotli breakdown                                   | [docs/file-size.md](docs/file-size.md)           |

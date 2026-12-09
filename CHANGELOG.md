@@ -1,5 +1,13 @@
 # Changelog — VS Code extension
 
+## 1.8.0
+
+- New Toggle Quotes command (`Alt+Q`, right-click menu or Command Palette): cycles the quotes around the cursor between `"`, `'` and `` ` `` in any editor, including the viewer's Edit mode. The quote list is configurable via `devToolsViewer.toggleQuotes.chars`.
+- Quick log no longer breaks JS/TS shorthand arrow functions: logging a parameter or a value in `x => x * 2` now turns it into `x => { log; return x * 2; }`.
+- The Log Lines view now lists every log call in the file (`console.*`, `fmt.Print*`, …), not just ours; only lines with our prefix can be deleted or cleared.
+- New DevTools: Show Log Lines command focuses the Log Lines view.
+- Quick log on a variable inside a `return` / `throw` statement now inserts the log above it, so it actually runs.
+
 ## 1.7.1
 
 - The HAR viewer's JSON tree copy value, copy path and open buttons are now compact icon buttons.
