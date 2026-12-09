@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.7.1
+
+- The HAR viewer's JSON tree copy value, copy path and open buttons are now compact icon buttons.
+
 ## 1.7.0
 
 - New quick log: select a variable and press Ctrl+Alt+L to insert a log line below it for JS/TS, Go, PHP, Lua, Shell and Java. Several variables in one selection (`a, b` or function parameters) get one log each; non-variable selections are skipped.
