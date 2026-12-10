@@ -1,5 +1,14 @@
 # Changelog — VS Code extension
 
+## 1.10.0
+
+- New Diff Compare panel, the same tool as the browser extension's: run **DevTools: Open Diff Compare**, then pick or paste two files. Right-click files in the Explorer or an editor tab (**Compare with Diff**; select two to fill both sides), or a selection in the editor (**Add to Diff Compare**), to send them to it. The viewer's Compare button now works too.
+
+## 1.9.0
+
+- Log viewer now detects and colors Android logcat, Go/Kubernetes (glog) and `level=...` logfmt/JSON lines, plus Java `SEVERE`/`FINE`/`VERBOSE` levels and stack traces.
+- Log viewer now colors timestamps, pid/tid, tags, class names, numbers, booleans, IPs, paths and strings, with a new Syntax dropdown (Auto / Android Logcat / Generic Log / Plain Text) and a Row tint option (Off / Warnings+ / All levels). Rows are now tinted only for warnings and errors by default.
+
 ## 1.8.0
 
 - New Toggle Quotes command (`Alt+Q`, right-click menu or Command Palette): cycles the quotes around the cursor between `"`, `'` and `` ` `` in any editor, including the viewer's Edit mode. The quote list is configurable via `devToolsViewer.toggleQuotes.chars`.
