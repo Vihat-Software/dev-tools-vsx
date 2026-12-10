@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.10.1
+
+- Markdown preview now renders ```` ```mermaid ```` code blocks as diagrams, GitHub alerts (`> [!NOTE]`), footnotes and YAML front matter.
+
 ## 1.10.0
 
 - New Diff Compare panel, the same tool as the browser extension's: run **DevTools: Open Diff Compare**, then pick or paste two files. Right-click files in the Explorer or an editor tab (**Compare with Diff**; select two to fill both sides), or a selection in the editor (**Add to Diff Compare**), to send them to it. The viewer's Compare button now works too.
