@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.10.2
+
+- Epoch timestamp hints (`// ...` after 10/13-digit values) now show your local time as `hh:mm:ss dd/mm/yyyy UTC+7` instead of a UTC ISO string.
+
 ## 1.10.1
 
 - Markdown preview now renders ```` ```mermaid ```` code blocks as diagrams, GitHub alerts (`> [!NOTE]`), footnotes and YAML front matter.
