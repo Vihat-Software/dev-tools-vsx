@@ -32,4 +32,4 @@ opens as
 
 ## Gutter preview
 
-Every inline `<svg>` — in JS / TS / JSX / TSX, and also HTML, Vue, Svelte and Astro — gets a thumbnail in the gutter and a hover preview on the `<svg` tag. Turn it off with `devToolsViewer.gutterPreview.svgComponents`. See [Gutter preview](gutter-preview.md).
+Every inline `<svg>` — in JS / TS / JSX / TSX, and also HTML, Vue, Svelte and Astro — gets a thumbnail in the gutter and a hover preview on the `<svg` tag. Import lines that point at a component file (`import Icon from '@/assets/icons/Help'`) show that component's first `<svg>` too. Turn it off with `devToolsViewer.gutterPreview.svgComponents`. See [Gutter preview](gutter-preview.md).

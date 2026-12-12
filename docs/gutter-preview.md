@@ -15,6 +15,7 @@ A thumbnail in the gutter, and the full image on hover, for every image referenc
 | Extension-less URL | matched by `urlDetectionPatterns` |
 | Data URI | `data:image/png;base64,…`, `url("data:image/svg+xml;utf8,<svg …>")`, percent-encoded SVG |
 | Inline SVG | `<svg>` elements and SVG React components ([details](svg-component.md)) |
+| Imported SVG component | `import IconHelp from '@/assets/icons/Help'` — the first `<svg>` in the imported `.tsx` / `.jsx` / `.ts` / `.js` file (or its `index`), shown on the import path |
 | AsciiDoc | `image::a.png[]` relative to `:imagesdir:` |
 
 Formats: svg, png, jpg / jpeg / jfif, gif, bmp, ico, webp, avif.

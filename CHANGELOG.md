@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.10.3
+
+- Gutter preview now shows the icon for an imported SVG component too, e.g. `import IconHelp from '@/assets/icons/Help'` (relative paths and tsconfig aliases).
+
 ## 1.10.2
 
 - Epoch timestamp hints (`// ...` after 10/13-digit values) now show your local time as `hh:mm:ss dd/mm/yyyy UTC+7` instead of a UTC ISO string.
