@@ -1,5 +1,34 @@
 # Changelog — VS Code extension
 
+## 1.10.9
+
+- The Raw tab now has the same top and bottom padding as the editor view.
+
+## 1.10.8
+
+- Download can now convert XML → JSON, YAML → JSON, and JSON → YAML / XML.
+
+## 1.10.7
+
+- On narrower windows the viewer toolbar buttons and theme picker become compact icon buttons with tooltips, and the toolbar wraps onto a second row later than before.
+
+## 1.10.6
+
+- Viewer icons now use one consistent icon set.
+- SVG viewer now opens more icon-sprite formats as an icon grid: sprites without an `xmlns`, with a BOM or HTML entities, icons defined as `<g>` under `<defs>`, stacks of nested `<svg>` icons, shared gradients/clip paths, `<style>` classes, and icons that `<use>` other icons.
+
+## 1.10.5
+
+- Gutter preview now shows icons from icon libraries — `lucide-*` (react, preact, vue, solid, svelte, angular, react-native), `@tabler/icons-react`, `@phosphor-icons/react`, `@ant-design/icons` — and your own SVG components, on each `<Icon />` and its `import` name (default, named, `A as B`, `import * as`, barrel files). One icon per line goes in the gutter; several on a line are drawn inline.
+- Image imports (`import logo from './logo.png'`, `?react` SVGs) now preview where the name is used, e.g. `<img src={logo} />`.
+- When a line has several image references, the gutter preview now draws each one inline before its reference instead of showing only the first.
+- SVG component detection (gutter preview and Open SVG Component) is no longer thrown off by `<svg>` mentioned in a comment.
+
+## 1.10.4
+
+- Viewer: new Focus button hides the toolbar and the view tabs (Viewer/Raw etc.) for distraction-free reading (remembered across tabs and reloads); move the mouse to the top edge to slide the toolbar back in.
+- Viewer: word wrap, minimap and font size are now remembered the next time a viewer opens.
+
 ## 1.10.3
 
 - Gutter preview now shows the icon for an imported SVG component too, e.g. `import IconHelp from '@/assets/icons/Help'` (relative paths and tsconfig aliases).
