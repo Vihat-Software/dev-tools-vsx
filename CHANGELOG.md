@@ -1,5 +1,11 @@
 # Changelog — VS Code extension
 
+## 1.10.12
+
+- Log lines: logging a parameter of a multi-line function, or a variable inside a hook callback like `useEffect(() => { … })`, now inserts inside that function instead of after it.
+- Log lines: selecting a nested field like `b` in `A.b` now logs `A.b`.
+- Smaller download: SVG minify and emoji shortcodes load only when used, and a duplicate math renderer is gone.
+
 ## 1.10.11
 
 - Markdown preview: code blocks no longer show an extra blank line at the end.
