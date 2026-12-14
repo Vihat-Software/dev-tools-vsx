@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.10.10
+
+- Markdown preview now shows relative images (e.g. a README's screenshots) from the file's folder and workspace.
+
 ## 1.10.9
 
 - The Raw tab now has the same top and bottom padding as the editor view.
