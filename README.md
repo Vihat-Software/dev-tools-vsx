@@ -6,17 +6,18 @@ A developer toolkit for VS Code: a rich viewer for the files the editor doesn't 
 
 ## Core features
 
-| Feature                     | What it does                                                                                               | Guide                                            |
-| --------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| **Viewer**                  | Log, HAR, JSON, JSON Lines, CSV/TSV, Markdown, SVG, GraphQL and Lottie in purpose-built, read-only viewers | [docs/viewer.md](docs/viewer.md)                 |
-| **FracturedJson formatter** | Compact, table-aligned JSON formatting, plus Minify JSON                                                   | [docs/fractured-json.md](docs/fractured-json.md) |
-| **JSON formatters**         | Standard, compact, sorted-keys and FracturedJson formatting; minify, sort keys, escape / unescape          | [docs/json-tools.md](docs/json-tools.md)         |
-| **SVG components**          | Open the `<svg>` of a React / React Native component in the SVG viewer                                     | [docs/svg-component.md](docs/svg-component.md)   |
-| **Gutter preview**          | Image thumbnails in the gutter and on hover for paths, URLs, data URIs and inline SVG                      | [docs/gutter-preview.md](docs/gutter-preview.md) |
-| **Toggle quotes**           | Cycle the quotes around the cursor between `"`, `'` and `` ` `` (`Alt+Q`); the quote list is configurable  | [docs/toggle-quotes.md](docs/toggle-quotes.md)   |
-| **Sort lines**              | Sort, reverse, shuffle and de-duplicate lines                                                              | [docs/sort-lines.md](docs/sort-lines.md)         |
-| **Log lines**               | Insert a log for the selected variable (JS/TS, Go, PHP, Lua, Shell, Java); list, jump to and clear them    | [docs/log-lines.md](docs/log-lines.md)           |
-| **File size**               | Status-bar size of the file or selection, with a gzip / brotli breakdown                                   | [docs/file-size.md](docs/file-size.md)           |
+| Feature                     | What it does                                                                                               | Guide                                              |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| **Viewer**                  | Log, HAR, JSON, JSON Lines, CSV/TSV, Markdown, SVG, GraphQL and Lottie in purpose-built, read-only viewers | [docs/viewer.md](docs/viewer.md)                   |
+| **FracturedJson formatter** | Compact, table-aligned JSON formatting, plus Minify JSON                                                   | [docs/fractured-json.md](docs/fractured-json.md)   |
+| **JSON formatters**         | Standard, compact, sorted-keys and FracturedJson formatting; minify, sort keys, escape / unescape          | [docs/json-tools.md](docs/json-tools.md)           |
+| **SVG components**          | Open the `<svg>` of a React / React Native component in the SVG viewer                                     | [docs/svg-component.md](docs/svg-component.md)     |
+| **Gutter preview**          | Image thumbnails in the gutter and on hover for paths, URLs, data URIs and inline SVG                      | [docs/gutter-preview.md](docs/gutter-preview.md)   |
+| **Color highlight**         | Highlights hex, rgb, hsl, hwb, lch, named colors and color variables right in the text                     | [docs/color-highlight.md](docs/color-highlight.md) |
+| **Toggle quotes**           | Cycle the quotes around the cursor between `"`, `'` and `` ` `` (`Alt+Q`); the quote list is configurable  | [docs/toggle-quotes.md](docs/toggle-quotes.md)     |
+| **Sort lines**              | Sort, reverse, shuffle and de-duplicate lines                                                              | [docs/sort-lines.md](docs/sort-lines.md)           |
+| **Log lines**               | Insert a log for the selected variable (JS/TS, Go, PHP, Lua, Shell, Java); list, jump to and clear them    | [docs/log-lines.md](docs/log-lines.md)             |
+| **File size**               | Status-bar size of the file or selection, with a gzip / brotli breakdown                                   | [docs/file-size.md](docs/file-size.md)             |
 
 Everything runs locally. Your files are never uploaded.
 

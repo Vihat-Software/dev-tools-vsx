@@ -1,5 +1,10 @@
 # Changelog — VS Code extension
 
+## 1.11.0
+
+- New color highlight: colors in any file get a colored background (or dot, outline, underline, text color) — hex, `rgb()`, `hsl()`, `hwb()`, `lch()`, color names such as `black` and `tomato` (not in Markdown / plain text), bare `r, g, b` / `h, s%, l%` values, and uses of `var(--x)` / `$x` / `@x` whose color is defined in the same file. Configure with `devToolsViewer.colorHighlight.*`; toggle from the command palette.
+- Gutter preview shows icons faster: local images appear first and downloads follow, icons load in parallel, and icons outside the viewport stay while you scroll.
+
 ## 1.10.12
 
 - Log lines: logging a parameter of a multi-line function, or a variable inside a hook callback like `useEffect(() => { … })`, now inserts inside that function instead of after it.
