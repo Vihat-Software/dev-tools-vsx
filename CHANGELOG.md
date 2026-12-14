@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.10.11
+
+- Markdown preview: code blocks no longer show an extra blank line at the end.
+
 ## 1.10.10
 
 - Markdown preview now shows relative images (e.g. a README's screenshots) from the file's folder and workspace.
