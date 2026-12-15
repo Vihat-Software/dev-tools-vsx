@@ -1,5 +1,20 @@
 # Changelog — VS Code extension
 
+## 1.11.3
+
+- Markdown preview: `.mdx` files now open in the viewer: JSX components show as labelled boxes (components that aren't imported are flagged "unresolved"), `<Kbd>` renders as a key, `{expressions}` show as chips, and import/export lines are hidden.
+- Markdown preview: front matter now shows as an accent card (like the GitHub alerts) with monospace keys, and lists read as comma-separated values.
+
+## 1.11.2
+
+- Markdown preview: new Print button (and Ctrl/Cmd+P) prints or saves the whole preview as PDF, named after the document title, with cleaner page breaks (headings stay with their text; code blocks, tables and quotes aren't split).
+
+## 1.11.1
+
+- Edit mode: the left editor is now labeled "Editor" and the preview on the right no longer repeats a Source tab.
+- Markdown preview: the outline panel now adapts to the window width — narrower on small windows and hidden on very narrow ones. The Outline checkbox is now remembered.
+- File size: the status bar now also shows the size of non-text files such as images, PDFs and fonts, and clicking it shows their details.
+
 ## 1.11.0
 
 - New color highlight: colors in any file get a colored background (or dot, outline, underline, text color) — hex, `rgb()`, `hsl()`, `hwb()`, `lch()`, color names such as `black` and `tomato` (not in Markdown / plain text), bare `r, g, b` / `h, s%, l%` values, and uses of `var(--x)` / `$x` / `@x` whose color is defined in the same file. Configure with `devToolsViewer.colorHighlight.*`; toggle from the command palette.
