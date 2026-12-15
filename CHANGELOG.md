@@ -1,5 +1,15 @@
 # Changelog — VS Code extension
 
+## 1.11.5
+
+- Viewer: the Compare button is now hidden for files too large to hand off (over 2 MB) instead of opening an empty tool.
+- Viewer: the Edit button now only appears for files with a real preview (Markdown, SVG, Lottie).
+
+## 1.11.4
+
+- Log Lines: the function name is now found for components declared with typed/destructured props or wrapped in `memo`/`forwardRef`.
+- Log Lines: logging a variable from a multi-line `const { a, b } = useHook(…)` now inserts the line below the whole statement, not inside the call.
+
 ## 1.11.3
 
 - Markdown preview: `.mdx` files now open in the viewer: JSX components show as labelled boxes (components that aren't imported are flagged "unresolved"), `<Kbd>` renders as a key, `{expressions}` show as chips, and import/export lines are hidden.
