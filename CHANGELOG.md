@@ -1,5 +1,17 @@
 # Changelog — VS Code extension
 
+## 1.11.8
+
+- The editor title "Open in Viewer" button now also shows for diff tabs opened from the Git changes view, and opens the current version of the file.
+
+## 1.11.7
+
+- Viewer: in-page Markdown links like `[§1](#heading)` now scroll to the heading instead of navigating away.
+
+## 1.11.6
+
+- Viewer: sitemap.xml and sitemap index files open in a new Preview tab — a filterable list of URLs with last-modified, priority and change frequency, plus Copy, CSV and JSON export.
+
 ## 1.11.5
 
 - Viewer: the Compare button is now hidden for files too large to hand off (over 2 MB) instead of opening an empty tool.
