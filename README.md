@@ -2,7 +2,7 @@
 
 A developer toolkit for VS Code: a rich viewer for the files the editor doesn't show well, plus a handful of everyday editor tools. Each feature is our own take — rebuilt, merged and extended from older single-purpose extensions — and has its own guide with samples.
 
-![JSON viewer](docs/media/viewer-json.gif)
+![JSON viewer](screenshots/vscode/viewer-json.gif)
 
 ## Core features
 
@@ -14,6 +14,7 @@ A developer toolkit for VS Code: a rich viewer for the files the editor doesn't 
 | **SVG components**          | Open the `<svg>` of a React / React Native component in the SVG viewer                                     | [docs/svg-component.md](docs/svg-component.md)     |
 | **Gutter preview**          | Image thumbnails in the gutter and on hover for paths, URLs, data URIs and inline SVG                      | [docs/gutter-preview.md](docs/gutter-preview.md)   |
 | **Color highlight**         | Highlights hex, rgb, hsl, hwb, lch, named colors and color variables right in the text                     | [docs/color-highlight.md](docs/color-highlight.md) |
+| **TODO highlight**          | Highlights `TODO:` / `FIXME:` and your own keywords, and lists them for the file or workspace              | [docs/todo-highlight.md](docs/todo-highlight.md)   |
 | **Toggle quotes**           | Cycle the quotes around the cursor between `"`, `'` and `` ` `` (`Alt+Q`); the quote list is configurable  | [docs/toggle-quotes.md](docs/toggle-quotes.md)     |
 | **Sort lines**              | Sort, reverse, shuffle and de-duplicate lines                                                              | [docs/sort-lines.md](docs/sort-lines.md)           |
 | **Log lines**               | Insert a log for the selected variable (JS/TS, Go, PHP, Lua, Shell, Java); list, jump to and clear them    | [docs/log-lines.md](docs/log-lines.md)             |

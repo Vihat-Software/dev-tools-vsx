@@ -1,5 +1,25 @@
 # Changelog — VS Code extension
 
+## 1.13.3
+
+- Word documents get an Outline panel listing their headings; click one to jump to it.
+
+## 1.13.2
+
+- RTF, Word, Excel and PowerPoint previews now follow the dark theme instead of staying bright white.
+
+## 1.13.1
+
+- Open Rich Text (.rtf) files as a formatted document (fonts, colors, highlights, shading), with a Source tab.
+
+## 1.13.0
+
+- Preview Word (.docx), Excel (.xlsx, .xls), PowerPoint (.pptx) and PDF files in the viewer. PowerPoint and PDF show a thumbnail panel and step through slides/pages with the mouse wheel and arrow keys, all four formats have a Print button, PowerPoint has a Presentation mode (optional auto-advance), and spreadsheets support column resizing, overflowing text and cell comments. Zoom replaces the font size for these files. Everything is rendered locally.
+
+## 1.12.0
+
+- New TODO highlight: `TODO:` and `FIXME:` (and your own keywords, each with its own colors) are highlighted in any file. Commands list the annotations in the current file or the whole workspace. Configure with `devToolsViewer.todoHighlight.*`.
+
 ## 1.11.8
 
 - The editor title "Open in Viewer" button now also shows for diff tabs opened from the Git changes view, and opens the current version of the file.

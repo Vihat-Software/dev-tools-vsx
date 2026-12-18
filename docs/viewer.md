@@ -2,7 +2,7 @@
 
 Rich, read-only viewers for the files VS Code doesn't show well. It is the same viewer as the Dev Tools browser extension, running inside your editor.
 
-![Log viewer with level highlighting](media/viewer-log.gif)
+![Log viewer with level highlighting](../screenshots/vscode/viewer-log.gif)
 
 ## Formats
 
@@ -24,33 +24,51 @@ Rich, read-only viewers for the files VS Code doesn't show well. It is the same 
 
 Nested JSON inside strings is expanded, epoch timestamps get a date hint, and keys can be sorted. Each option toggles from the toolbar.
 
-![JSON viewer toggling Expand Nested, Sort Keys and Epoch Hints](media/viewer-json.gif)
+![JSON viewer toggling Expand Nested, Sort Keys and Epoch Hints](../screenshots/vscode/viewer-json.gif)
 
 ### JSON Lines and CSV / TSV
 
 Columns are detected automatically. Search and filter by level or field; the tab shows how many rows match.
 
-![JSON Lines table filtered by a search term](media/viewer-jsonl.gif)
+![JSON Lines table filtered by a search term](../screenshots/vscode/viewer-jsonl.gif)
 
-![CSV table view](media/viewer-csv.png)
+![CSV table view](../screenshots/vscode/viewer-csv.png)
 
 ### SVG
 
 Switch between the rendered preview and the source, zoom, and download as PNG, JPG or WebP.
 
-![SVG preview and source tabs with zoom](media/viewer-svg.gif)
+![SVG preview and source tabs with zoom](../screenshots/vscode/viewer-svg.gif)
 
 ### Markdown
 
 Rendered preview with math, tables, code blocks and an outline.
 
-![Markdown preview with outline](media/viewer-markdown.png)
+![Markdown preview with outline](../screenshots/vscode/viewer-markdown.png)
+
+### HAR
+
+Network request table with All / Fetch/XHR / WS filters, plus headers, payloads, timings and response bodies per request.
+
+![HAR request table](../screenshots/vscode/viewer-har.png)
+
+### GraphQL
+
+Syntax-highlighted `.graphql` / `.gql` files.
+
+![GraphQL viewer](../screenshots/vscode/viewer-graphql.png)
+
+### Lottie
+
+Animated preview with playback controls, plus the source JSON.
+
+![Lottie preview with playback controls](../screenshots/vscode/viewer-lottie.png)
 
 ### Themes
 
 The first open follows your VS Code light or dark theme. Pick another palette from the theme menu and it is remembered.
 
-![Switching the viewer theme](media/viewer-themes.gif)
+![Switching the viewer theme](../screenshots/vscode/viewer-themes.gif)
 
 ## Open a file
 
