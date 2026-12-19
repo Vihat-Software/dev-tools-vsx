@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.14.0
+
+- TODO highlight now colors comments by their leading tag, like Better Comments: `// !` alert (red), `// ?` question (blue), `// *` highlight (green), `// TODO` (orange) and `// //` struck out, in colors that follow your theme. Works in line and block comments of most languages; add your own tags with `devToolsViewer.todoHighlight.commentTags.tags`.
+
 ## 1.13.3
 
 - Word documents get an Outline panel listing their headings; click one to jump to it.
