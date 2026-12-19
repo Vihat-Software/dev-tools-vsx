@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.14.4
+
+- Source Control: the Open in Viewer button moved from the Changes list to the top-right toolbar of the diff editor that opens when you select a changed file (still in the right-click menu).
+
 ## 1.14.3
 
 - Import Cost: the minified + gzipped size of each imported package is shown after its import/require line, colored by weight. Off by default (sizes come from bundlephobia.com); turn on `devToolsViewer.importCost.enabled`.
