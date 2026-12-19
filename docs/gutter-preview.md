@@ -2,6 +2,8 @@
 
 A thumbnail in the gutter, and the full image on hover, for every image reference in the text — in any file type. Our take on the *Image Preview* (gutter-preview) extension, with inline SVG, tsconfig aliases and a theme-aware `currentColor`.
 
+Try `samples/gutter-preview.html` (data URIs and inline `<svg>`, also works in the browser viewer) and `samples/gutter-preview/demo.tsx` (relative paths and imports, VS Code only).
+
 ## What it recognizes
 
 | Reference | Example |

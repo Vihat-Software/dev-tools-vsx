@@ -1,4 +1,5 @@
-// Open this file in the dev host to see comment tags (devToolsViewer.todoHighlight.commentTags.*).
+// Comment tags + TODO keywords sample. Open it in the viewer (drop it on the popup) or in VS Code
+// (settings: devToolsViewer.todoHighlight.*).
 
 // ! Alert: deprecated, do not use
 // ? Question: why is this needed?
@@ -23,3 +24,7 @@ export function demo(a: number) {
  * ? and a question on its own line
  */
 export const url = 'http://example.com'; // * only this part is a comment
+
+// TODO: keyword highlight works in any file, even outside comments
+// FIXME: and this one is pink
+export const note = 'TODO: also matched inside strings';

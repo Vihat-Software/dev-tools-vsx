@@ -33,6 +33,8 @@ Like _Better Comments_: a comment is colored by the tag right after its delimite
 
 Works in line and block comments for most languages (the whole block takes the first line's tag when `multilineComments` is on). The defaults use theme colors (`editorError.foreground`, `editorInfo.foreground`, `disabledForeground`, `editorWarning.foreground`, `gitDecoration.addedResourceForeground`), so they follow your theme. `color` and `backgroundColor` accept a CSS color or any theme color id. Add your own: `{ "tag": "note", "color": "#07f", "italic": true }` in `commentTags.tags` (`color`, `backgroundColor`, `bold`, `italic`, `underline`, `strikethrough`).
 
+See `samples/comment-tags.ts`.
+
 ## Commands
 
 - **DevTools: Toggle TODO Highlight** — turn it on or off everywhere

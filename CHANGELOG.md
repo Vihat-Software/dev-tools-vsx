@@ -1,5 +1,22 @@
 # Changelog — VS Code extension
 
+## 1.14.3
+
+- Import Cost: the minified + gzipped size of each imported package is shown after its import/require line, colored by weight. Off by default (sizes come from bundlephobia.com); turn on `devToolsViewer.importCost.enabled`.
+
+## 1.14.2
+
+- Gutter preview now resolves relative image paths and imports (`../assets/logo.png`) in files opened from Source Control (diffs and history), not just from disk.
+- Error Lens: the most severe error, warning or info of each line is shown after its text on a tinted line, in every editor — from any language server (TypeScript, CSS, ESLint, …). Settings: `devToolsViewer.errorLens.enabled` and `.severity`. The viewer's own editors get it too (Settings → Interface).
+
+## 1.14.1
+
+- Source Control: the Open in Viewer button now shows on supported files in the Changes list.
+- Viewer: comments are colored by their leading tag, `TODO:`/`FIXME:` are highlighted, colors are painted behind their text, and data-URI and inline `<svg>` images get a gutter thumbnail, in every viewer editor. Toggle them in Settings → Interface.
+- Viewer: the gutter image preview now opens a larger, scaled-up image on hover, and remote image links now show in that hover.
+- Viewer: inline `<svg>` written as JSX/TSX now gets a gutter preview in the viewer editors.
+- Gutter preview no longer misses every inline `<svg>` in an HTML file whose comments mention a bare `<svg>`.
+
 ## 1.14.0
 
 - TODO highlight now colors comments by their leading tag, like Better Comments: `// !` alert (red), `// ?` question (blue), `// *` highlight (green), `// TODO` (orange) and `// //` struck out, in colors that follow your theme. Works in line and block comments of most languages; add your own tags with `devToolsViewer.todoHighlight.commentTags.tags`.

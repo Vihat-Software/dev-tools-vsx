@@ -6,17 +6,17 @@ Rich, read-only viewers for the files VS Code doesn't show well. It is the same 
 
 ## Formats
 
-| Format | Files | What you get |
-| --- | --- | --- |
-| Log | `.log` | Level highlighting (error / warn / info / debug), ANSI colors, search, live follow while the file grows |
-| HAR | `.har` | Network request table with filters, headers, payloads, timings and response bodies |
-| JSON | `.json` | Formatted view that expands nested JSON inside strings, shows epoch timestamps as dates, and can sort keys |
-| JSON Lines | `.jsonl` `.ndjson` | Table view with auto-detected columns, plus level / text filters |
-| CSV / TSV | `.csv` `.tsv` | Table view |
-| Markdown | `.md` `.markdown` | Rendered preview (with math), outline and source |
-| SVG | `.svg` | Rendered preview and source; download as PNG / JPG / WebP at a size you set |
-| GraphQL | `.graphql` `.gql` | Syntax-highlighted view |
-| Lottie | `.lottie` `.lottie.json` | Animated preview with playback controls, plus the source JSON |
+| Format     | Files                    | What you get                                                                                               |
+| ---------- | ------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Log        | `.log`                   | Level highlighting (error / warn / info / debug), ANSI colors, search, live follow while the file grows    |
+| HAR        | `.har`                   | Network request table with filters, headers, payloads, timings and response bodies                         |
+| JSON       | `.json`                  | Formatted view that expands nested JSON inside strings, shows epoch timestamps as dates, and can sort keys |
+| JSON Lines | `.jsonl` `.ndjson`       | Table view with auto-detected columns, plus level / text filters                                           |
+| CSV / TSV  | `.csv` `.tsv`            | Table view                                                                                                 |
+| Markdown   | `.md` `.markdown`        | Rendered preview (with math), outline and source                                                           |
+| SVG        | `.svg`                   | Rendered preview and source; download as PNG / JPG / WebP at a size you set                                |
+| GraphQL    | `.graphql` `.gql`        | Syntax-highlighted view                                                                                    |
+| Lottie     | `.lottie` `.lottie.json` | Animated preview with playback controls, plus the source JSON                                              |
 
 ## Previews
 
@@ -69,6 +69,10 @@ Animated preview with playback controls, plus the source JSON.
 The first open follows your VS Code light or dark theme. Pick another palette from the theme menu and it is remembered.
 
 ![Switching the viewer theme](../screenshots/vscode/viewer-themes.gif)
+
+## Editor extras
+
+The viewer's editors share the editor features of this extension: comments colored by tag (`!` `?` `*` `//` `todo`), `TODO:` / `FIXME:` highlight, color highlight (hex, rgb, hsl, names, `var(--x)` / `$x` / `@x`) and gutter thumbnails for data-URI and inline `<svg>` images. Toggle them in the viewer settings (Settings → Interface).
 
 ## Open a file
 

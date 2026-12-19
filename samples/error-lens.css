@@ -1,0 +1,31 @@
+/* Error Lens sample. Open it in the viewer (drop it on the popup) or in any VS Code editor.
+   Each line below that has a problem shows its most severe message after the text, on a tinted line.
+   Turn it off in Settings → Interface → "Inline diagnostics (Error Lens)". */
+
+/* warning: unknown property */
+.card {
+    colour: red;
+    padding: 12px;
+}
+
+/* warning: empty rule */
+.empty {
+}
+
+/* warning: duplicate declaration (the first one is dead) */
+.badge {
+    display: block;
+    display: inline-block;
+}
+
+/* error: a value is expected */
+.button {
+    color: ;
+    background: #09f;
+}
+
+/* error: unknown at-rule body, missing closing brace below */
+.broken {
+    margin: 0 auto
+    border: 1px solid #ccc;
+}

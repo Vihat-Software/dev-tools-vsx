@@ -4,6 +4,8 @@ Marks the web colors it finds in your text. Our take on _Color Highlight_.
 
 It works in every language. Documents up to 200 KB are highlighted whole; bigger ones only around what is on screen (±60 lines), so huge files stay fast.
 
+Try it on `samples/color-highlight.css`.
+
 ## What it finds
 
 - Hex: `#rgb`, `#rgba`, `#rrggbb`, `#rrggbbaa` (or `#aarrggbb` with `useARGB`)

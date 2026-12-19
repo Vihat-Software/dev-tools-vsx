@@ -1,0 +1,43 @@
+/* Color highlight sample: every color below gets a background behind its text. */
+
+:root {
+    /* hex: 3, 4, 6 and 8 digits */
+    --hex-short: #f80;
+    --hex-alpha: #f80a;
+    --hex-long: #1e90ff;
+    --hex-long-alpha: #1e90ff80;
+
+    /* functional notations */
+    --rgb: rgb(255, 99, 71);
+    --rgba: rgba(255, 99, 71, 0.5);
+    --rgb-modern: rgb(30 144 255 / 60%);
+    --hsl: hsl(258, 100%, 65%);
+    --hsla: hsla(258, 100%, 65%, 0.4);
+    --hwb: hwb(200 10% 20%);
+    --lch: lch(60% 70 40);
+
+    /* named colors */
+    --named: rebeccapurple;
+
+    /* variables: usages resolve to the color they point at */
+    --brand: #7c4dff;
+    --brand-soft: var(--brand);
+}
+
+.card {
+    color: tomato;
+    background: var(--brand-soft);
+    border: 1px solid rgba(124, 77, 255, 0.35);
+    box-shadow: 0 2px 6px hsl(258deg 100% 65% / 20%);
+}
+
+.badge {
+    color: white;
+    background-color: darkorange;
+}
+
+/* numbers are not colors and stay unhighlighted: */
+.card::after {
+    width: 100px;
+    margin: 10px 20px 30px;
+}
