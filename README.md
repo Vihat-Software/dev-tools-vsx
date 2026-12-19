@@ -2,7 +2,10 @@
 
 A developer toolkit for VS Code: a rich viewer for the files the editor doesn't show well, plus a handful of everyday editor tools. Each feature is our own take — rebuilt, merged and extended from older single-purpose extensions — and has its own guide with samples.
 
-![JSON viewer](screenshots/vscode/viewer-json.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="screenshots/vscode/light/viewer-json.gif">
+  <img alt="JSON viewer" src="screenshots/vscode/dark/viewer-json.gif">
+</picture>
 
 ## Core features
 

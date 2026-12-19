@@ -2,7 +2,10 @@
 
 Rich, read-only viewers for the files VS Code doesn't show well. It is the same viewer as the Dev Tools browser extension, running inside your editor.
 
-![Log viewer with level highlighting](../screenshots/vscode/viewer-log.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-log.gif">
+  <img alt="Log viewer with level highlighting" src="../screenshots/vscode/dark/viewer-log.gif">
+</picture>
 
 ## Formats
 
@@ -24,51 +27,78 @@ Rich, read-only viewers for the files VS Code doesn't show well. It is the same 
 
 Nested JSON inside strings is expanded, epoch timestamps get a date hint, and keys can be sorted. Each option toggles from the toolbar.
 
-![JSON viewer toggling Expand Nested, Sort Keys and Epoch Hints](../screenshots/vscode/viewer-json.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-json.gif">
+  <img alt="JSON viewer toggling Expand Nested, Sort Keys and Epoch Hints" src="../screenshots/vscode/dark/viewer-json.gif">
+</picture>
 
 ### JSON Lines and CSV / TSV
 
 Columns are detected automatically. Search and filter by level or field; the tab shows how many rows match.
 
-![JSON Lines table filtered by a search term](../screenshots/vscode/viewer-jsonl.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-jsonl.gif">
+  <img alt="JSON Lines table filtered by a search term" src="../screenshots/vscode/dark/viewer-jsonl.gif">
+</picture>
 
-![CSV table view](../screenshots/vscode/viewer-csv.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-csv.png">
+  <img alt="CSV table view" src="../screenshots/vscode/dark/viewer-csv.png">
+</picture>
 
 ### SVG
 
 Switch between the rendered preview and the source, zoom, and download as PNG, JPG or WebP.
 
-![SVG preview and source tabs with zoom](../screenshots/vscode/viewer-svg.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-svg.gif">
+  <img alt="SVG preview and source tabs with zoom" src="../screenshots/vscode/dark/viewer-svg.gif">
+</picture>
 
 ### Markdown
 
 Rendered preview with math, tables, code blocks and an outline.
 
-![Markdown preview with outline](../screenshots/vscode/viewer-markdown.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-markdown.png">
+  <img alt="Markdown preview with outline" src="../screenshots/vscode/dark/viewer-markdown.png">
+</picture>
 
 ### HAR
 
 Network request table with All / Fetch/XHR / WS filters, plus headers, payloads, timings and response bodies per request.
 
-![HAR request table](../screenshots/vscode/viewer-har.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-har.png">
+  <img alt="HAR request table" src="../screenshots/vscode/dark/viewer-har.png">
+</picture>
 
 ### GraphQL
 
 Syntax-highlighted `.graphql` / `.gql` files.
 
-![GraphQL viewer](../screenshots/vscode/viewer-graphql.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-graphql.png">
+  <img alt="GraphQL viewer" src="../screenshots/vscode/dark/viewer-graphql.png">
+</picture>
 
 ### Lottie
 
 Animated preview with playback controls, plus the source JSON.
 
-![Lottie preview with playback controls](../screenshots/vscode/viewer-lottie.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-lottie.png">
+  <img alt="Lottie preview with playback controls" src="../screenshots/vscode/dark/viewer-lottie.png">
+</picture>
 
 ### Themes
 
 The first open follows your VS Code light or dark theme. Pick another palette from the theme menu and it is remembered.
 
-![Switching the viewer theme](../screenshots/vscode/viewer-themes.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-themes.gif">
+  <img alt="Switching the viewer theme" src="../screenshots/vscode/dark/viewer-themes.gif">
+</picture>
 
 ## Editor extras
 

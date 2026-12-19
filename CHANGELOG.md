@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.14.5
+
+- Markdown preview: inline `code` text is no longer orange, so it stays readable in light themes.
+
 ## 1.14.4
 
 - Source Control: the Open in Viewer button moved from the Changes list to the top-right toolbar of the diff editor that opens when you select a changed file (still in the right-click menu).
