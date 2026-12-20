@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.14.6
+
+- Image Frame: right-click an image in the Explorer or its editor tab (or use the button in the image preview's title bar) → Frame Image. Put it on a gradient or solid background with padding, rounded corners and a shadow, then copy it or save it as PNG, JPEG or WebP.
+
 ## 1.14.5
 
 - Markdown preview: inline `code` text is no longer orange, so it stays readable in light themes.
