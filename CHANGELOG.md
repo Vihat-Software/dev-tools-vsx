@@ -1,5 +1,9 @@
 # Changelog — VS Code extension
 
+## 1.14.7
+
+- Comment tags: a quoted glob like `'**/*.ts'` no longer starts a fake block comment, so later lines (e.g. one starting with `//`) are not struck through or recolored by mistake.
+
 ## 1.14.6
 
 - Image Frame: right-click an image in the Explorer or its editor tab (or use the button in the image preview's title bar) → Frame Image. Put it on a gradient or solid background with padding, rounded corners and a shadow, then copy it or save it as PNG, JPEG or WebP.
