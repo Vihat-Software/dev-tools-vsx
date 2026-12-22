@@ -14,8 +14,8 @@ Rich, read-only viewers for the files VS Code doesn't show well. It is the same 
 | Log        | `.log`                   | Level highlighting (error / warn / info / debug), ANSI colors, search, live follow while the file grows    |
 | HAR        | `.har`                   | Network request table with filters, headers, payloads, timings and response bodies                         |
 | JSON       | `.json`                  | Formatted view that expands nested JSON inside strings, shows epoch timestamps as dates, and can sort keys |
-| JSON Lines | `.jsonl` `.ndjson`       | Table view with auto-detected columns, plus level / text filters                                           |
-| CSV / TSV  | `.csv` `.tsv`            | Table view                                                                                                 |
+| JSON Lines | `.jsonl` `.ndjson`       | Table view with auto-detected columns, level / text / column filters and group-by                          |
+| CSV / TSV  | `.csv` `.tsv`            | Table view with column filters and group-by                                                                |
 | Markdown   | `.md` `.markdown`        | Rendered preview (with math), outline and source                                                           |
 | SVG        | `.svg`                   | Rendered preview and source; download as PNG / JPG / WebP at a size you set                                |
 | GraphQL    | `.graphql` `.gql`        | Syntax-highlighted view                                                                                    |
@@ -34,7 +34,7 @@ Nested JSON inside strings is expanded, epoch timestamps get a date hint, and ke
 
 ### JSON Lines and CSV / TSV
 
-Columns are detected automatically. Search and filter by level or field; the tab shows how many rows match.
+Columns are detected automatically. Search and filter by level or field; **Group by** folds rows under one header per value with a count (Shift+click a header folds or unfolds all). The tab shows how many rows match.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="../screenshots/vscode/light/viewer-jsonl.gif">

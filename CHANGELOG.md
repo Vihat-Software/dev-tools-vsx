@@ -1,5 +1,17 @@
 # Changelog — VS Code extension
 
+## 1.14.8
+
+### Added
+
+- CSV, TSV and JSON Lines tables: group rows by a column, with a row count per group.
+
+### Fixed
+
+- Pressing Esc now closes dialogs, such as the JSON view of a JSON Lines row.
+- CSV, TSV and JSON Lines tables: the row-number column is hidden when the first column already numbers the rows.
+- Color highlighting no longer treats the start of a dotted number like `#192.168.2.5` as a color.
+
 ## 1.14.7
 
 - Comment tags: a quoted glob like `'**/*.ts'` no longer starts a fake block comment, so later lines (e.g. one starting with `//`) are not struck through or recolored by mistake.

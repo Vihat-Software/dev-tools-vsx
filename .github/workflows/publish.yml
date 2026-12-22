@@ -1,8 +1,8 @@
 # Trusted publishing for the Dev Tools Viewer VS Code extension.
-# Source of truth lives in the private monorepo (scripts/vsx/publish.yml); `yarn vscode:sync-docs`
+# Source of truth lives in the private monorepo (scripts/vsx/publish.yml); `bun run vscode:sync-docs`
 # copies it to .github/workflows/publish.yml in this repo — don't edit it here.
 #
-# Flow: `yarn vscode:release` (private repo) builds the .vsix and attaches it to a GitHub
+# Flow: `bun run vscode:release` (private repo) builds the .vsix and attaches it to a GitHub
 # release here; publishing that release runs this workflow, which exchanges a GitHub OIDC token
 # for a short-lived Marketplace credential (`vsce publish --oidc`, no PAT stored anywhere) and
 # publishes the attached .vsix. Needs a Trusted Publishing policy on the publisher pointing at this
