@@ -1,5 +1,68 @@
 # Changelog — VS Code extension
 
+## 1.14.13
+
+### Changed
+
+- PowerPoint preview: presentation mode is removed here, because a VS Code panel can't go full screen.
+
+### Fixed
+
+- PowerPoint viewer: boxes, labels and tags grouped on a slide are no longer missing, and table cells without a fill no longer show a grey background or a black edge.
+- PowerPoint viewer: text in Keynote-made decks now keeps its size, color, font and alignment, blank lines and "no wrap" labels lay out like in PowerPoint, so text no longer overflows, wraps or overlaps dividers.
+
+## 1.14.12
+
+### Added
+
+- Word (.docx), Excel (.xlsx) and PowerPoint (.pptx) files now open in the viewer, with the same toolbar, slide rail and presentation mode as the browser extension.
+- SVG viewer: a Resize button in the toolbar opens Resize Image for the file.
+- Resize Image: sizes are capped at 16384 px per side and 100 megapixels, and typed or preset sizes are kept within that.
+- JSON viewer: multi-line arrays show how many items they hold, and there is a Copy button for the formatted JSON.
+- PowerPoint preview: hover a slide thumbnail to present from that slide.
+- PowerPoint preview: the Present button now starts from the first slide; "From current slide" is in its options menu.
+
+### Changed
+
+- Frame Image and Resize Image use VS Code's own icons; only the viewer's Open buttons keep the Dev Tools logo.
+
+### Fixed
+
+- The Presentation options menu in the toolbar now opens.
+- PowerPoint slides keep their own background and text colours, like the real Office.
+
+## 1.14.11
+
+### Changed
+
+- The Markdown preview no longer shows a Print button, since VS Code can't open a print dialog.
+
+### Added
+
+- Works in untrusted (restricted mode) workspaces.
+- Open the viewer on a file from a commit's revision (Git history / Timeline) from the tab menu and title bar.
+- Log statements can be inserted for a selected condition such as `a && b`, `!user || user.id != id` or `value >= base && i < units.length - 1`.
+- File info: the status bar and details table show the file extension and MIME type, plus pixel size and aspect ratio for images and videos.
+- Resize Image: change an image's width and height (keep ratio, percent presets, PNG/JPEG/WebP) and save it as a new file.
+
+## 1.14.10
+
+### Added
+
+- Scroll to top / bottom buttons in long Markdown, PDF, RTF, Word, PowerPoint and Excel previews, shown only when the page scrolls.
+- PDF and Word previews: a Fit page / Fit width toggle in the toolbar. Fit width fills the screen width and scrolls freely; Fit page keeps one page in view and the mouse wheel steps page by page. Word documents now step page by page too.
+- PDF preview: a Rotate button turns the pages counterclockwise, like the browser's own PDF viewer.
+
+### Changed
+
+- The "All icons" back button in the SVG sprite viewer now uses a proper icon.
+
+## 1.14.9
+
+### Added
+
+- Pretty TS errors: hover a TypeScript error to see its long types formatted and highlighted, with copy and explain buttons. TypeScript's own message is shortened so types aren't shown twice.
+
 ## 1.14.8
 
 ### Added

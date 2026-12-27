@@ -1,16 +1,17 @@
 # File size
 
-The size of the active file — or of your selection — in the status bar. Our take on *File Size*.
+The size of the active file in the status bar. Our take on *File Size*.
 
 ## Use it
 
-- It shows up bottom-left (or right) as `12.4 KB`; with a selection it reads `Selection: 340 B`.
+- It shows up bottom-left (or right) as `12.4 KB`; for images and videos it also shows the extension, pixel size and aspect ratio (`PNG 800 × 600 (4:3)`).
 - **Click it** (or run **DevTools: Show File Size Details**) to print a table to the **File Size** Output channel:
 
 ```text
 +----------------+---------------------------+
 | Name           | /work/app/data.json       |
-| Scope          | Whole document            |
+| Extension      | .json                     |
+| MIME type      | application/json          |
 | Language       | json                      |
 | Lines          | 1,204                     |
 | Characters     | 38,415                    |
