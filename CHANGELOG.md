@@ -1,5 +1,12 @@
 # Changelog — VS Code extension
 
+## 1.14.14
+
+### Changed
+
+- Markdown preview: quotes (`>`) now show as a tinted card with an accent bar, tidy spacing, and a lighter style for nested quotes.
+- Markdown preview: code blocks are now syntax-colored for more languages (shell/bash, Python, Go, Rust, Java, C/C++, C#, PHP, Ruby, Kotlin, Swift, Dart, Lua, PowerShell, Dockerfile, TOML/INI, Protobuf, SCSS, Less) and diffs show added and removed lines in color.
+
 ## 1.14.13
 
 ### Changed
