@@ -1,5 +1,21 @@
 # Changelog — VS Code extension
 
+## 1.14.16
+
+### Fixed
+
+- XLSX viewer: cells now show their Excel number format (e.g. 40% instead of 0.4, dates, currency).
+- Log lines: logging a variable inside a multi-line destructuring (e.g. `const [
+  { payload: a },
+  ...
+] = await Promise.all([...])`) now puts the log after the whole statement instead of right after that line.
+
+## 1.14.15
+
+### Changed
+
+- DOCX, XLSX and RTF viewers: the document page and spreadsheet grid now stay white in dark themes, so colors, highlights and charts look exactly as authored.
+
 ## 1.14.14
 
 ### Changed
